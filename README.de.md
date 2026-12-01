@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24527651.svg)](https://doi.org/10.5281/zenodo.24527651)
 
-[Version 1.1.0](https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.0)
+[Version 1.1.1](https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.1)
 
 <p align="center">
   <img src="portraits/wuensche.jpg" alt="August Wünsche" height="180">
@@ -66,8 +66,12 @@ Siehe [LICENSE.md](LICENSE.md). Neu erstellte Dokumentation und redaktionelle Au
 
 ## Zitieren
 
-Igor Mendel Itkin (Hg.): *August Wünsche – Midraschim*. Version 1.1.0, 2026. https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.0. Bitte zusätzlich die jeweilige Druckausgabe und bei den Sefaria-Dateien die dortige Digitalisierung angeben. Siehe [CITATION.cff](CITATION.cff).
+Igor Mendel Itkin (Hg.): *August Wünsche – Midraschim*. Version 1.1.1, 2026. https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.1. Bitte zusätzlich die jeweilige Druckausgabe und bei den Sefaria-Dateien die dortige Digitalisierung angeben. Siehe [CITATION.cff](CITATION.cff).
 
+
+## Änderungen in 1.1.1 (2026-12-01)
+
+- Zenodo-Metadaten (`.zenodo.json`) mit richtiger Versionsangabe; Inhalt wie 1.1.0.
 
 ## Änderungen in 1.1.0 (2026-12-01)
 
