@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24527651.svg)](https://doi.org/10.5281/zenodo.24527651)
 
-[Version 1.0.0](https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.0.0)
+[Version 1.1.0](https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.0)
 
 <p align="center">
   <img src="portraits/wuensche.jpg" alt="August Wünsche" height="180">
@@ -66,4 +66,10 @@ See [LICENSE.md](LICENSE.md). New documentation and editorial preparation: CC BY
 
 ## Citation
 
-Igor Mendel Itkin (ed.): *August Wünsche – Midraschim*. Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24527651. Please also cite the printed edition used and Sefaria's digitization where applicable. See [CITATION.cff](CITATION.cff).
+Igor Mendel Itkin (ed.): *August Wünsche – Midraschim*. Version 1.1.0, 2026. https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.0. Please also cite the printed edition used and Sefaria's digitization where applicable. See [CITATION.cff](CITATION.cff).
+
+
+## Changes in 1.1.0 (2026-12-01)
+
+- Synchronize the Safran-derived files and source references with commit e4f755c, including older citation spellings, Mishnah references without an M prefix, folio/column citations and Midrash forms.
+- Retain the documented edition selection, source-specific rights, reference structure and unresolved editorial limitations. Standalone validation passes.

@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24527651.svg)](https://doi.org/10.5281/zenodo.24527651)
 
-[Version 1.0.0](https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.0.0)
+[Version 1.1.0](https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.0)
 
 <p align="center">
   <img src="portraits/wuensche.jpg" alt="August Wünsche" height="180">
@@ -66,4 +66,11 @@ Siehe [LICENSE.md](LICENSE.md). Neu erstellte Dokumentation und redaktionelle Au
 
 ## Zitieren
 
-Igor Mendel Itkin (Hg.): *August Wünsche – Midraschim*. Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24527651. Bitte zusätzlich die jeweilige Druckausgabe und bei den Sefaria-Dateien die dortige Digitalisierung angeben. Siehe [CITATION.cff](CITATION.cff).
+Igor Mendel Itkin (Hg.): *August Wünsche – Midraschim*. Version 1.1.0, 2026. https://github.com/mitkin89/wunesche-midraschim/releases/tag/1.1.0. Bitte zusätzlich die jeweilige Druckausgabe und bei den Sefaria-Dateien die dortige Digitalisierung angeben. Siehe [CITATION.cff](CITATION.cff).
+
+
+## Änderungen in 1.1.0 (2026-12-01)
+
+- Safran-Textstände und Quellenverweise auf e4f755c aktualisiert, einschließlich älterer Zitationsschreibungen, Mischna ohne vorangestelltes M sowie Blatt-/Spalten- und Midraschangaben.
+- Die drei separat archivierten Sefaria-Ergänzungen bleiben erhalten.
+- Standalone-Prüfung bestanden: 13 Werke, 5.897 nichtleere Segmente, 4.069 Fußnotenmarker und 21 Verweisdateien.
