@@ -25,16 +25,25 @@ def leaves(value):
         for child in value.values(): yield from leaves(child)
     else: raise ValueError('Unexpected text node: ' + repr(type(value)))
 works = []
+# Bereshit, Shemot and Vayikra Rabbah are kept as downloaded from Sefaria; Safran bundles the same text.
+external = json.loads((ROOT/'sources/sefaria/manifest.json').read_text())
+from_sefaria = {i['title'] for i in external['items']}
+bundled_text = {}; bundled_links = {}
 for item in sorted(items, key=lambda i: i['title']):
     title = item['title']; slug = title.replace(' ', '_')
     file = 'data/' + slug + '.json'
-    data = json.loads(copy('bundled/' + item['rel'], file))
-    strings = list(leaves(data['text']))
     links = []
+    if title in from_sefaria:
+        bundled_text[title] = json.loads((SOURCE / 'bundled' / item['rel']).read_bytes())['text']
+        bundled_links[title] = links
+    else:
+        data = json.loads(copy('bundled/' + item['rel'], file))
+        strings = list(leaves(data['text']))
     for source in sorted((SOURCE / 'bundled/links').glob('*.tsv')):
         if source.stem == title or source.stem.startswith(title + ', '):
             dest = 'links/' + source.name
             copy(str(source.relative_to(SOURCE)), dest); links.append(dest)
+    if title in from_sefaria: continue
     outline = 'outlines/' + title + '.json'
     if (SOURCE / outline).exists(): copy(outline, outline)
     else: outline = None
@@ -43,12 +52,12 @@ for item in sorted(items, key=lambda i: i['title']):
                   'characters': sum(map(len, strings)), 'footnote_markers': sum(t.count('class="footnote-marker"') for t in strings),
                   'links': links, 'outline': outline})
 # Include the three explicitly selected Wünsche editions downloaded from Sefaria.
-external = json.loads((ROOT/'sources/sefaria/manifest.json').read_text())
 for item in external['items']:
     raw = (ROOT/item['file']).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == item['sha256']
     d = json.loads(raw); title = item['title']
     assert d['versionTitle'] == item['version_metadata']['versionTitle']
+    assert bundled_text.get(title, d['text']) == d['text'], 'Safran and Sefaria text differ: ' + title
     file = 'data/' + title.replace(' ', '_') + '.json'
     (ROOT/file).write_bytes(raw)
     exported[file] = item['sha256']
@@ -60,7 +69,7 @@ for item in external['items']:
                   'segments': len(strings), 'nonempty_segments': sum(bool(t.strip()) for t in strings),
                   'characters': sum(map(len, strings)),
                   'footnote_markers': sum(t.count('class="footnote-marker"') for t in strings),
-                  'links': [], 'outline': None})
+                  'links': bundled_links.get(title, []), 'outline': None})
 works.sort(key=lambda w: w['title'])
 copy('portraits/wuensche.jpg', 'portraits/wuensche.jpg')
 for name in ['assemble.py', 'blocks.py', 'build_out.py', 'merge.py', 'AUFTRAG_OCR.md', 'AUFTRAG_SEG.md']:

@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/mitkin89/Safran",
-  "source_commit": "e4f755c629c9cb6ee380d350359d413b9f8942ab",
+  "source_commit": "f3ee88d6c2acc2d022767c19c47c6cfbcbb03d23",
   "scope": "All Wünsche editions in the public Safran bundled manifest, plus Bereshit, Shemot and Vayikra Rabbah from Sefaria; not a complete bibliography or complete printed editions.",
   "works": [
     {
@@ -70,7 +70,9 @@
       "nonempty_segments": 1037,
       "characters": 1401195,
       "footnote_markers": 637,
-      "links": [],
+      "links": [
+        "links/Bereshit Rabbah.tsv"
+      ],
       "outline": null
     },
     {
@@ -223,6 +225,33 @@
       "outline": null
     },
     {
+      "title": "Midrash Mishlei",
+      "file": "data/Midrash_Mishlei.json",
+      "source": "bundled/own/Midrash Mishlei/de/Der Midrasch Mischle, deutsch von A. Wünsche, Leipzig 1885 (Transkription mit Claude).json",
+      "safran_manifest_entry": {
+        "rel": "own/Midrash Mishlei/de/Der Midrasch Mischle, deutsch von A. Wünsche, Leipzig 1885 (Transkription mit Claude).json",
+        "title": "Midrash Mishlei",
+        "heTitle": "מדרש משלי",
+        "language": "English",
+        "versionTitle": "Der Midrasch Mischle, deutsch von A. Wünsche, Leipzig 1885 (Transkription mit Claude)",
+        "categories": [
+          "Midrash",
+          "Aggadah"
+        ],
+        "kind": "de",
+        "hash": "38eb0e233340a25056c8289eadb8357b0b423bbe"
+      },
+      "text_language": "de",
+      "segments": 140,
+      "nonempty_segments": 136,
+      "characters": 212746,
+      "footnote_markers": 56,
+      "links": [
+        "links/Midrash Mishlei.tsv"
+      ],
+      "outline": null
+    },
+    {
       "title": "Midrash Shmuel",
       "file": "data/Midrash_Shmuel.json",
       "source": "bundled/own/Midrash Shmuel/de/Midrasch Samuel (Aus Israels Lehrhallen V), deutsch von A. Wünsche, Leipzig 1910 (Transkription eScriptorium).json",
@@ -246,6 +275,33 @@
       "footnote_markers": 518,
       "links": [
         "links/Midrash Shmuel.tsv"
+      ],
+      "outline": null
+    },
+    {
+      "title": "Midrash Tehillim",
+      "file": "data/Midrash_Tehillim.json",
+      "source": "bundled/own/Midrash Tehillim/de/Midrasch Tehillim, deutsch von A. Wünsche, Trier 1892–1893 (Transkription mit Claude).json",
+      "safran_manifest_entry": {
+        "rel": "own/Midrash Tehillim/de/Midrasch Tehillim, deutsch von A. Wünsche, Trier 1892–1893 (Transkription mit Claude).json",
+        "title": "Midrash Tehillim",
+        "heTitle": "מדרש תהילים",
+        "language": "English",
+        "versionTitle": "Midrasch Tehillim, deutsch von A. Wünsche, Trier 1892–1893 (Transkription mit Claude)",
+        "categories": [
+          "Midrash",
+          "Aggadah"
+        ],
+        "kind": "de",
+        "hash": "9f57393174cf16a6531daab8a7ad1611dd9e1a0a"
+      },
+      "text_language": "de",
+      "segments": 808,
+      "nonempty_segments": 806,
+      "characters": 1791937,
+      "footnote_markers": 818,
+      "links": [
+        "links/Midrash Tehillim.tsv"
       ],
       "outline": null
     },
@@ -344,7 +400,9 @@
       "nonempty_segments": 464,
       "characters": 975753,
       "footnote_markers": 105,
-      "links": [],
+      "links": [
+        "links/Shemot Rabbah.tsv"
+      ],
       "outline": null
     },
     {
@@ -414,7 +472,9 @@
       "nonempty_segments": 330,
       "characters": 757568,
       "footnote_markers": 156,
-      "links": [],
+      "links": [
+        "links/Vayikra Rabbah.tsv"
+      ],
       "outline": null
     }
   ],
@@ -426,7 +486,9 @@
     "data/Esther_Rabbah.json": "d4bcc1747aab617c4eb0b01ea0a544c20a0eac82d60783730ceb12b6fd83969e",
     "data/Kohelet_Rabbah.json": "6c5d4e34a17bb3cd2d3143a710afe597143fcc6f05d2607a2be5657cbeb67cb0",
     "data/Mekhilta_DeRabbi_Yishmael.json": "0949109441082079f7199970fb8ba19bf081fed1a966be91ee64a5dca643f88d",
+    "data/Midrash_Mishlei.json": "009e65e6a749e5c5306c42c9f63099d79a957d8294f8c3829936c4f3b2d25f28",
     "data/Midrash_Shmuel.json": "8bbcfe50b035de5b14a76806071734f54afb5543ad99e8da958fc543233da362",
+    "data/Midrash_Tehillim.json": "e61e6d1acc557cd299fb4c3c85c93122fac3297068f363e9ced8d752d161c4a1",
     "data/Pesikta_DeRav_Kahana.json": "b0058637ed221bd38c50afb27775123552a0459a31c503816bb432185258ee51",
     "data/Ruth_Rabbah.json": "ecccaa95ed818576cbccd8fb6017d0e1b57843205ffabc958c3868bd356ee2ca",
     "data/Shemot_Rabbah.json": "fb3a243e60017390d5078c7303e3e254e522ca1b903cbf8887b23305b9fa7bea",
@@ -434,27 +496,32 @@
     "data/Vayikra_Rabbah.json": "89088f817d1b559f071cfcdd293512e26e1d840657ee5766482d258ed870777f",
     "docs/mechilta/AUFTRAG_OCR.md": "42c0347c408fff1813ee527dd50ec8914d38f51301c7db45840efe3c0b70fb23",
     "docs/mechilta/AUFTRAG_SEG.md": "8f9c920e01808a53b114d10560df414e691cd8adbf3f6c663c645c0cbe7d76c8",
-    "links/Bamidbar Rabbah.tsv": "91077d4d1088c92c7e3746ac35035c5ccbe1808ebed3143c92f9ceed799a04e1",
-    "links/Devarim Rabbah.tsv": "734008f29f697d55a062f3abcb2860a73e2477497f8691c01f74850f8348531c",
+    "links/Bamidbar Rabbah.tsv": "1ee943d821b1dd5950c12db327e2843db968c48b9d36a9efbf2285e1f477a588",
+    "links/Bereshit Rabbah.tsv": "9baf8cb11d7b1823516f2df67f95061d77ff07567bb2da90da9700bf42f610ca",
+    "links/Devarim Rabbah.tsv": "4700b44647eacd1d5cac3141996c15f10050e67d787b7f961e260c154a63e3db",
     "links/Eikhah Rabbah, Petichta.tsv": "627fa26b8414e08ed63b96d341a41898e42839967ed5fbd7b6562af1b0fe02dd",
-    "links/Eikhah Rabbah.tsv": "e4d7bc887c184ca2885c614224ad6c86f6aa2f9911fab5b1f14e5e04ad94faaf",
+    "links/Eikhah Rabbah.tsv": "051759f47e2a875830c016f899cd45c5e9e5fd60976776a408f71a732cf13f1a",
     "links/Esther Rabbah, Petichta.tsv": "5a905992bdfcd6ba64db40c48845ad9e2c7638a9c3ff0140b766fd4c5e441939",
-    "links/Esther Rabbah.tsv": "daa01c1afcc24e63c7bd5a90c32a7615526c9371c8943ea4f9de61c3c5cc5427",
-    "links/Kohelet Rabbah.tsv": "d098c244a175176bba99d4f36ccd6a7e2626384bddc38a5189ff9ebd61c6a308",
+    "links/Esther Rabbah.tsv": "a67f7e1ce63748a6a057066dc14c077afbf686c89bd2926f0af9a8a9d1c63266",
+    "links/Kohelet Rabbah.tsv": "8368f3f45a9056b2fa6cb2c1417ac62788de7a4b08b7cddfc090856be5df10af",
     "links/Mekhilta DeRabbi Yishmael, Tractate Amalek.tsv": "a06e43942190b34e32492dce8922b8d3af4430ab1c060dc92a971e5c1222acb0",
     "links/Mekhilta DeRabbi Yishmael, Tractate Bachodesh.tsv": "47662d749519c3e133a9ce630e6dbeb7950e963b611881d644a39fd313e5cc23",
     "links/Mekhilta DeRabbi Yishmael, Tractate Kaspa.tsv": "1030db36e4c494af88a90b7125521e7dc6ea511ae464e17d94a1b49853f6c95b",
     "links/Mekhilta DeRabbi Yishmael, Tractate Nezikin.tsv": "ef46bdb99f0436e994620a215a5486777892f065056ef8743b7747f3d843d22d",
     "links/Mekhilta DeRabbi Yishmael, Tractate Pischa.tsv": "50d6695e3498089e0095b9f47aad70d49f7974820ed8daa34f04cca271a35837",
     "links/Mekhilta DeRabbi Yishmael, Tractate Shabbata.tsv": "3b485e3e2dab0eab7fb9f999e4efe7521059a58198b81d3920c674d7e51f21ae",
-    "links/Mekhilta DeRabbi Yishmael, Tractate Shirah.tsv": "8bbd5ab036a72c8743d70df93a10b974235dc9711f98e2a4c7c5c999982479de",
+    "links/Mekhilta DeRabbi Yishmael, Tractate Shirah.tsv": "0c015aecb5916a49a4a11181185fae63670c8bf32bb00c4977cac2882ab62de6",
     "links/Mekhilta DeRabbi Yishmael, Tractate Vayassa.tsv": "220814907280a3942dc1a5e63b4e8be6ffe5eee29e7233c7dc1ba552cf3e6349",
     "links/Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach.tsv": "91d4cd59a2a43c361f461d1680e3ac8a103055515f33903cadacb6459cab0f79",
-    "links/Midrash Shmuel.tsv": "7b4b2677f73faae366594445e6a00d0b1f4e4a858f39748ab77a1910afc1361f",
-    "links/Pesikta DeRav Kahana.tsv": "00595b7390621233906cc27f2d4115bd02e457550a196fb05b3803e9939d3a45",
+    "links/Midrash Mishlei.tsv": "1971428cc526ef280ea9025644a873081b412127747690e8a738ab3e5cb7316f",
+    "links/Midrash Shmuel.tsv": "b35c2366af375be81e0aa8c9c9049263cbe0c3bc9990293973a29d577cc8e812",
+    "links/Midrash Tehillim.tsv": "af17aecd9ce0c31c4daae75244f33c23b1fbccd92c0ed61057ea49db69ee636d",
+    "links/Pesikta DeRav Kahana.tsv": "c128a51a9c05c0df023743b0017d5c19642ec9e61ead3d7a69d215ab28c3310b",
     "links/Ruth Rabbah, Petichta.tsv": "8bc879a5a0c01a977673ca3acf32606fd77e0f1dc6279271103432676f7342df",
-    "links/Ruth Rabbah.tsv": "e65f7fe78f4776a17c8c972a0d1eefd1cba378c2ea4aec27708d794b2e3e4035",
-    "links/Shir HaShirim Rabbah.tsv": "b07e43698e32ae4d79acaadfca8bc1a12fcd26b4d41eff3fcb008943b6c5773b",
+    "links/Ruth Rabbah.tsv": "172d856576bc15dab7593f23de8c397a7b35aef5698059c96ac13957d059beb2",
+    "links/Shemot Rabbah.tsv": "73f27412f936ae2dcd48226e180ea25c06ffa19ead4272563d051def3cb201d6",
+    "links/Shir HaShirim Rabbah.tsv": "9ef8a6a3a011542300e3a85228b4b3af51f58e6359c851e9126b1966f3508118",
+    "links/Vayikra Rabbah.tsv": "93b1e2e508855a8fa6112fb690995cbfbf7945afb1557b0f0a41708008dba9ad",
     "portraits/wuensche.jpg": "600d8a23659167da72ef5c7484f8e9770b88e2319d625424b3875c1801e45cc8",
     "scripts/mechilta/assemble.py": "7a097bf0f6d9a141fb450ecf87de7e59e7c0f0dfce07dbe36a47fe2418b9466c",
     "scripts/mechilta/blocks.py": "a9f58cfaf7d34e0bdc27bc24061114a31781a1b001a26afc8ad82930a8d63046",
@@ -462,34 +529,41 @@
     "scripts/mechilta/merge.py": "3d219dbdead51312a258ba3625c2452fe0e3fa952d7af4b5ef65cf554fd9c800"
   },
   "sha256": {
-    "bundled/links/Bamidbar Rabbah.tsv": "91077d4d1088c92c7e3746ac35035c5ccbe1808ebed3143c92f9ceed799a04e1",
-    "bundled/links/Devarim Rabbah.tsv": "734008f29f697d55a062f3abcb2860a73e2477497f8691c01f74850f8348531c",
+    "bundled/links/Bamidbar Rabbah.tsv": "1ee943d821b1dd5950c12db327e2843db968c48b9d36a9efbf2285e1f477a588",
+    "bundled/links/Bereshit Rabbah.tsv": "9baf8cb11d7b1823516f2df67f95061d77ff07567bb2da90da9700bf42f610ca",
+    "bundled/links/Devarim Rabbah.tsv": "4700b44647eacd1d5cac3141996c15f10050e67d787b7f961e260c154a63e3db",
     "bundled/links/Eikhah Rabbah, Petichta.tsv": "627fa26b8414e08ed63b96d341a41898e42839967ed5fbd7b6562af1b0fe02dd",
-    "bundled/links/Eikhah Rabbah.tsv": "e4d7bc887c184ca2885c614224ad6c86f6aa2f9911fab5b1f14e5e04ad94faaf",
+    "bundled/links/Eikhah Rabbah.tsv": "051759f47e2a875830c016f899cd45c5e9e5fd60976776a408f71a732cf13f1a",
     "bundled/links/Esther Rabbah, Petichta.tsv": "5a905992bdfcd6ba64db40c48845ad9e2c7638a9c3ff0140b766fd4c5e441939",
-    "bundled/links/Esther Rabbah.tsv": "daa01c1afcc24e63c7bd5a90c32a7615526c9371c8943ea4f9de61c3c5cc5427",
-    "bundled/links/Kohelet Rabbah.tsv": "d098c244a175176bba99d4f36ccd6a7e2626384bddc38a5189ff9ebd61c6a308",
+    "bundled/links/Esther Rabbah.tsv": "a67f7e1ce63748a6a057066dc14c077afbf686c89bd2926f0af9a8a9d1c63266",
+    "bundled/links/Kohelet Rabbah.tsv": "8368f3f45a9056b2fa6cb2c1417ac62788de7a4b08b7cddfc090856be5df10af",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Amalek.tsv": "a06e43942190b34e32492dce8922b8d3af4430ab1c060dc92a971e5c1222acb0",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Bachodesh.tsv": "47662d749519c3e133a9ce630e6dbeb7950e963b611881d644a39fd313e5cc23",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Kaspa.tsv": "1030db36e4c494af88a90b7125521e7dc6ea511ae464e17d94a1b49853f6c95b",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Nezikin.tsv": "ef46bdb99f0436e994620a215a5486777892f065056ef8743b7747f3d843d22d",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Pischa.tsv": "50d6695e3498089e0095b9f47aad70d49f7974820ed8daa34f04cca271a35837",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Shabbata.tsv": "3b485e3e2dab0eab7fb9f999e4efe7521059a58198b81d3920c674d7e51f21ae",
-    "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Shirah.tsv": "8bbd5ab036a72c8743d70df93a10b974235dc9711f98e2a4c7c5c999982479de",
+    "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Shirah.tsv": "0c015aecb5916a49a4a11181185fae63670c8bf32bb00c4977cac2882ab62de6",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Vayassa.tsv": "220814907280a3942dc1a5e63b4e8be6ffe5eee29e7233c7dc1ba552cf3e6349",
     "bundled/links/Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach.tsv": "91d4cd59a2a43c361f461d1680e3ac8a103055515f33903cadacb6459cab0f79",
-    "bundled/links/Midrash Shmuel.tsv": "7b4b2677f73faae366594445e6a00d0b1f4e4a858f39748ab77a1910afc1361f",
-    "bundled/links/Pesikta DeRav Kahana.tsv": "00595b7390621233906cc27f2d4115bd02e457550a196fb05b3803e9939d3a45",
+    "bundled/links/Midrash Mishlei.tsv": "1971428cc526ef280ea9025644a873081b412127747690e8a738ab3e5cb7316f",
+    "bundled/links/Midrash Shmuel.tsv": "b35c2366af375be81e0aa8c9c9049263cbe0c3bc9990293973a29d577cc8e812",
+    "bundled/links/Midrash Tehillim.tsv": "af17aecd9ce0c31c4daae75244f33c23b1fbccd92c0ed61057ea49db69ee636d",
+    "bundled/links/Pesikta DeRav Kahana.tsv": "c128a51a9c05c0df023743b0017d5c19642ec9e61ead3d7a69d215ab28c3310b",
     "bundled/links/Ruth Rabbah, Petichta.tsv": "8bc879a5a0c01a977673ca3acf32606fd77e0f1dc6279271103432676f7342df",
-    "bundled/links/Ruth Rabbah.tsv": "e65f7fe78f4776a17c8c972a0d1eefd1cba378c2ea4aec27708d794b2e3e4035",
-    "bundled/links/Shir HaShirim Rabbah.tsv": "b07e43698e32ae4d79acaadfca8bc1a12fcd26b4d41eff3fcb008943b6c5773b",
+    "bundled/links/Ruth Rabbah.tsv": "172d856576bc15dab7593f23de8c397a7b35aef5698059c96ac13957d059beb2",
+    "bundled/links/Shemot Rabbah.tsv": "73f27412f936ae2dcd48226e180ea25c06ffa19ead4272563d051def3cb201d6",
+    "bundled/links/Shir HaShirim Rabbah.tsv": "9ef8a6a3a011542300e3a85228b4b3af51f58e6359c851e9126b1966f3508118",
+    "bundled/links/Vayikra Rabbah.tsv": "93b1e2e508855a8fa6112fb690995cbfbf7945afb1557b0f0a41708008dba9ad",
     "bundled/own/Bamidbar Rabbah/de/Der Midrasch Bemidbar Rabba. Zum ersten Male ins Deutsche uebertragen von Dr. August Wünsche. Leizig 1885 [de].json": "b167c325790a9095d1d982079bfb5b2bff42d2c93b93ffe4d3c46214e864fee7",
     "bundled/own/Devarim Rabbah/de/Der Midrasch Debarim Rabba; zum ersten Male ins Dt. übertr. von August Wünsche. Leipzig 1882.json": "0648afabc170b8d11f7364087a71bd0bf8aa42f2a902e549910cc85b2980ab34",
     "bundled/own/Eikhah Rabbah/de/Der Midrasch Echa Rabbati, deutsch von A. Wünsche, Leipzig 1881 (Transkription eScriptorium).json": "b30fde052c1e954c0aa5962a99717469c07c6d7802022366269e13db976e091b",
     "bundled/own/Esther Rabbah/de/Der Midrasch Esther, deutsch von A. Wünsche, Leipzig 1880 (Transkription eScriptorium).json": "d4bcc1747aab617c4eb0b01ea0a544c20a0eac82d60783730ceb12b6fd83969e",
     "bundled/own/Kohelet Rabbah/de/Der Midrasch Kohelet, deutsch von A. Wünsche, Leipzig 1880 (Transkription eScriptorium).json": "6c5d4e34a17bb3cd2d3143a710afe597143fcc6f05d2607a2be5657cbeb67cb0",
     "bundled/own/Mekhilta DeRabbi Yishmael/de/Mechiltha. Ein tannaitischer Midrasch zu Exodus, übersetzt und erläutert von J. Winter und A. Wünsche, Leipzig 1909.json": "0949109441082079f7199970fb8ba19bf081fed1a966be91ee64a5dca643f88d",
+    "bundled/own/Midrash Mishlei/de/Der Midrasch Mischle, deutsch von A. Wünsche, Leipzig 1885 (Transkription mit Claude).json": "009e65e6a749e5c5306c42c9f63099d79a957d8294f8c3829936c4f3b2d25f28",
     "bundled/own/Midrash Shmuel/de/Midrasch Samuel (Aus Israels Lehrhallen V), deutsch von A. Wünsche, Leipzig 1910 (Transkription eScriptorium).json": "8bbcfe50b035de5b14a76806071734f54afb5543ad99e8da958fc543233da362",
+    "bundled/own/Midrash Tehillim/de/Midrasch Tehillim, deutsch von A. Wünsche, Trier 1892–1893 (Transkription mit Claude).json": "e61e6d1acc557cd299fb4c3c85c93122fac3297068f363e9ced8d752d161c4a1",
     "bundled/own/Pesikta DeRav Kahana/de/Pesikta des Rab Kahana, deutsch von A. Wünsche, Leipzig 1885 (Transkription eScriptorium).json": "b0058637ed221bd38c50afb27775123552a0459a31c503816bb432185258ee51",
     "bundled/own/Ruth Rabbah/de/Der Midrasch Ruth, deutsch von A. Wünsche, Leipzig 1880 (Transkription eScriptorium).json": "ecccaa95ed818576cbccd8fb6017d0e1b57843205ffabc958c3868bd356ee2ca",
     "bundled/own/Shir HaShirim Rabbah/de/Der Midrasch Schir Haschirim, deutsch von A. Wünsche, Leipzig 1880 (Transkription eScriptorium).json": "6b8657df94defd1f586ffccdd4adc4c5a72ea72935c115e7e68f02a72e3679cc",
